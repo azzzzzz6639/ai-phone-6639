@@ -4437,6 +4437,10 @@
     /* ================= 0.66 更新日志信息页 ================= */
     .changelog-entry-card{background:linear-gradient(150deg,rgba(238,244,255,.9),rgba(247,240,252,.9));border-color:rgba(122,104,166,.18)}
     .changelog-body{padding:15px 15px 34px;display:flex;flex-direction:column;gap:11px}.changelog-hero{padding:19px 17px;border-radius:20px;background:linear-gradient(135deg,#27324c,#51477a 57%,#8a688b);color:#fff}.changelog-eyebrow{font-size:9px;letter-spacing:2px;opacity:.75;margin:0}.changelog-hero h2{font-size:21px;line-height:1.4;margin:5px 0;color:#fff}.changelog-hero p{font-size:11.5px;line-height:1.85;color:#ede8f8;margin:3px 0}.changelog-search-row{display:flex;gap:7px;align-items:center;padding:4px 0}.changelog-search-row input{flex:1;min-width:0;height:38px;box-sizing:border-box;border:1px solid #d9d0e8;border-radius:12px;padding:0 12px;font-size:12px;background:rgba(255,255,255,.94);color:#343044;outline:none}.changelog-search-row input:focus{border-color:#8d75b4;box-shadow:0 0 0 3px rgba(131,104,173,.1)}.changelog-search-row button{flex:0 0 auto;height:35px;border:1px solid #d9d0e8;border-radius:10px;background:#fff;color:#65547e;padding:0 10px;font-size:11px;cursor:pointer}.changelog-count{font-size:10px;color:#80718f;line-height:1.5;margin:0 3px}.changelog-list{display:flex;flex-direction:column}.changelog-entry{display:grid;grid-template-columns:58px 1fr;gap:8px;position:relative;padding-bottom:12px}.changelog-rail{position:relative;padding-top:10px;text-align:right}.changelog-rail::after{content:"";position:absolute;right:-5px;top:16px;bottom:-17px;width:1px;background:linear-gradient(#d9d0e8,#e8e1f1)}.changelog-entry:last-child .changelog-rail::after{display:none}.changelog-version{display:inline-block;padding:3px 5px;border-radius:7px;background:#ece5f5;color:#5e4b79;font-size:10px;font-weight:700;letter-spacing:.2px;line-height:1.35;white-space:nowrap}.changelog-card{min-width:0;padding:12px 13px;border-radius:15px;border:1px solid #e5deee;background:rgba(255,255,255,.83);box-shadow:0 2px 8px rgba(70,55,96,.035)}.changelog-entry.is-latest .changelog-card{border-color:#bfa8d7;background:linear-gradient(155deg,#fff,#faf5ff);box-shadow:0 4px 15px rgba(90,68,120,.09)}.changelog-entry.is-latest .changelog-version{background:#65528b;color:#fff}.changelog-card-head{display:flex;align-items:flex-start;gap:6px;justify-content:space-between}.changelog-card-head h2{font-size:14px;line-height:1.55;margin:0;flex:1;color:#322c40}.changelog-latest-badge{flex:0 0 auto;font-size:8.5px;line-height:1.4;border-radius:99px;background:#725a9a;color:#fff;padding:3px 7px}.changelog-summary{font-size:11.5px;line-height:1.8;color:#62596f;margin:6px 0 0}.changelog-highlights{margin:8px 0 0;padding:8px 0 0 16px;border-top:1px dashed #e4dbed}.changelog-highlights li{font-size:10.8px;line-height:1.8;color:#544b62;margin:2px 0}.changelog-empty{text-align:center;padding:32px 15px;border:1px dashed #d9d0e8;border-radius:15px;color:#776b88}.changelog-empty strong{font-size:14px}.changelog-empty p{font-size:11px;line-height:1.7}.changelog-footnote{font-size:10px;line-height:1.8;color:#8a7f96;text-align:center;margin:7px 12px 0}.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+
+    /* ================= 0.67 窥屏：可滚动微信式群聊 + 共同记忆 ================= */
+    .peek-screen{background:#ededed}.peek-screen .top-bar{background:#f7f7f7}.peek-body{flex:1 1 auto;min-height:0;overflow-y:auto;-webkit-overflow-scrolling:touch;overscroll-behavior:contain;touch-action:pan-y;background:#ededed}.changelog-body{flex:1 1 auto;min-height:0;overflow-y:auto;-webkit-overflow-scrolling:touch;overscroll-behavior:contain}
+    .peek-room-head{background:#fff;border:1px solid #e4e4e4;border-radius:10px}.peek-room-cast,.peek-room-premise{color:#777}.peek-chat-log{gap:14px;padding:13px 0 9px}.peek-msg{display:grid;grid-template-columns:34px minmax(0,1fr);column-gap:8px;row-gap:1px;align-items:start;max-width:96%}.peek-msg-head{display:contents}.peek-msg-head strong{grid-column:2;grid-row:1;align-self:end;font-size:10.5px;color:#777;font-weight:500}.peek-msg-head time{grid-column:2;grid-row:2;font-size:8.5px;color:#aaa;margin-bottom:3px}.peek-avatar{grid-column:1;grid-row:1/4;width:34px;height:34px;border-radius:6px;font-size:13px;font-weight:600}.peek-msg .peek-bubble{grid-column:2;grid-row:3;justify-self:start;max-width:100%;position:relative;background:#fff!important;color:#191919!important;border:1px solid #e3e3e3!important;border-radius:4px 10px 10px 10px;padding:9px 11px;font-size:14px;line-height:1.65;box-shadow:none}.peek-msg .peek-bubble::before{content:"";position:absolute;left:-5px;top:9px;width:8px;height:8px;background:#fff;border-left:1px solid #e3e3e3;border-bottom:1px solid #e3e3e3;transform:rotate(45deg)}.peek-chat-card{background:#fff;border:1px solid #e5e5e5;border-radius:11px;padding:12px}.peek-chat-info strong{font-size:14px;color:#191919}.peek-chat-info small{color:#999}.peek-chat-info p{color:#777}.peek-memory-count{font-size:10.5px;line-height:1.7;color:#3a805c;background:#eef9f2;border-radius:9px;padding:7px 10px;margin:4px 0}.peek-controls{gap:7px}.peek-controls .button{flex:1 1 auto}.peek-busy{background:#fff;color:#666}.peek-screen .button--primary{background:#07c160;border-color:#07c160}
 </style>
 </head>
 
@@ -4463,7 +4467,7 @@
         <span class="lock-gear" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .34 1.87l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.7 1.7 0 0 0-1.87-.34 1.7 1.7 0 0 0-1.03 1.56V21a2 2 0 1 1-4 0v-.08A1.7 1.7 0 0 0 8.95 19.4a1.7 1.7 0 0 0-1.87.34l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06A1.7 1.7 0 0 0 4.6 15a1.7 1.7 0 0 0-1.56-1.03H3a2 2 0 1 1 0-4h.08A1.7 1.7 0 0 0 4.64 8.95a1.7 1.7 0 0 0-.34-1.87l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06A1.7 1.7 0 0 0 9 4.6a1.7 1.7 0 0 0 1.03-1.56V3a2 2 0 1 1 4 0v.08A1.7 1.7 0 0 0 15.05 4.64a1.7 1.7 0 0 0 1.87-.34l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06A1.7 1.7 0 0 0 19.4 9c.14.62.67 1.06 1.31 1.03H21a2 2 0 1 1 0 4h-.08c-.65-.03-1.18.4-1.52 1Z"/></svg></span>
         <span class="unlock-hint"><span aria-hidden="true"></span>轻触任意处 · 进入小手机</span>
       </span>
-      <span class="lock-mark">第六十六版 · 0.66</span>
+      <span class="lock-mark">第六十八版 · 0.68</span>
       <span class="title js-character-name" hidden>小满</span>
     </button>
 
@@ -4518,7 +4522,7 @@
         <div class="wechat-panel" id="wechat-panel-me" data-wechat-panel="me" hidden>
           <div class="wechat-me-card">
             <span class="wechat-me-avatar">我</span>
-            <div><strong id="wechat-me-display-name">小手机主人</strong><small>AI 小手机 · 第六十六版 0.66</small></div>
+            <div><strong id="wechat-me-display-name">小手机主人</strong><small>AI 小手机 · 第六十八版 0.68</small></div>
           </div>
           <details class="user-profile-details" id="user-profile-details">
             <summary><span><strong>我的个人档案</strong><small id="wechat-me-profile-summary">尚未填写 · 点这里设置用户资料</small></span><em>编辑 ∪</em></summary>
@@ -6016,6 +6020,7 @@
         <div class="info-card">
           <p class="info-label">数据保险箱</p>
           <p class="info-stat" id="data-stats">还没有聊天记录。</p>
+          <p class="field-hint" id="primary-storage-note">主存储：正在检查…</p>
 
           <div class="button-row">
             <button class="button button--secondary" id="export-btn" type="button">导出备份</button>
@@ -6055,7 +6060,7 @@
 <details class="backup-migrate-details"><summary>换机迁移 / 解绑说明</summary><p class="field-hint"><strong>换到新手机或新浏览器：</strong>①先点上方“导出备份”，把完整 JSON 存到安全位置；②在新设备打开同一版小手机；③用“导入备份”完整覆盖（清空式，推荐换机），或用“合并导入”只补新角色；④逐个重填模型 API Key 与扩展 Key（备份从不包含 Key）。</p><p class="field-hint"><strong>解绑旧设备：</strong>导出并确认新设备恢复成功后，回到旧设备点“清空全部数据”；现在没有账号云绑定，本机数据只存在这台设备的浏览器里。清理浏览器站点数据也会删除本机备份，请先保留导出的 JSON。</p></details>
 </div>
         <div class="info-card changelog-entry-card" id="changelog-entry-card">
-          <div class="version-line"><div><p class="info-label">关于小手机</p><h2 class="provider-section-title">更新日志</h2></div><span class="pill">v0.66</span></div>
+          <div class="version-line"><div><p class="info-label">关于小手机</p><h2 class="provider-section-title">更新日志</h2></div><span class="pill">v0.68</span></div>
           <p class="field-hint">每次更新改了什么，现在有单独的信息页了：按版本倒序查看摘要与更新重点，也可以搜索功能关键词或版本号。设置主页不再堆一大段版本长文。</p>
           <div class="button-row"><button class="button button--primary" id="open-changelog-btn" type="button" data-go="changelog-screen">查看更新日志 →</button></div>
         </div>
@@ -6304,7 +6309,7 @@
     // 微信式白底外壳与自定义外观、朋友圈；新增头像双击拍一拍、深色模式、通知中心。
     // 没有服务器，没有第三方脚本；API 请求只会发往你自己保存的模型提供商地址。
     // ============================================================
-    (function () {
+    (async function () {
       "use strict";
 
       const STORAGE_SETTINGS = "ai-phone.settings.v1";
@@ -7074,7 +7079,7 @@
         const lifeRaw = [];
         raw.forEach(function (item) {
           if (item && typeof item === "object"
-            && (item.sharedScope === "group" || item.sharedScope === "relationship")
+            && (item.sharedScope === "group" || item.sharedScope === "relationship" || item.sharedScope === "peek")
             && typeof item.sharedScopeId === "string" && item.sharedScopeId
             && typeof item.sharedMemoryId === "string" && item.sharedMemoryId) {
             mirrorRaw.push(item);
@@ -7116,13 +7121,13 @@
         mirrorRaw.slice(-MAX_MIRRORED_SHARED_MEMORY_ITEMS).forEach(function (item) {
           const text = normalizeLongMemoryText(item.text);
           if (!text) return;
-          const sharedScope = item.sharedScope === "group" ? "group" : "relationship";
+          const sharedScope = item.sharedScope === "group" ? "group" : (item.sharedScope === "peek" ? "peek" : "relationship");
           const sharedScopeId = item.sharedScopeId.slice(0, 100);
           const sharedMemoryId = item.sharedMemoryId.slice(0, 100);
           const mirrorKey = sharedScope + "|" + sharedScopeId + "|" + sharedMemoryId;
           if (seenMirrors.has(mirrorKey)) return;
           seenMirrors.add(mirrorKey);
-          let id = typeof item.id === "string" && item.id ? item.id.slice(0, 80) : (sharedScope === "group" ? "gshare-" : "rshare-") + sharedMemoryId.slice(0, 70);
+          let id = typeof item.id === "string" && item.id ? item.id.slice(0, 80) : (sharedScope === "group" ? "gshare-" : (sharedScope === "peek" ? "pshare-" : "rshare-")) + sharedMemoryId.slice(0, 70);
           if (seenIds.has(id)) id = createId("share");
           const memory = {
             id: id,
@@ -8319,6 +8324,42 @@
         }
       }
 
+      // ===== 0.68 IndexedDB primary persistence =====
+      const APP_DATA_DB_NAME = "ai-phone.data", APP_DATA_STORE = "kv", APP_DATA_KEYS = [STORAGE_SETTINGS, STORAGE_MESSAGES, STORAGE_GROUP_MESSAGES];
+      let appDataDbPromise = null, appStorageBackend = "localstorage", appDataWriteChain = Promise.resolve(), appDataLastWriteError = null, appDataMigrationReport = "";
+      function openAppDataDatabase() {
+        if (appDataDbPromise) return appDataDbPromise; if (!window.indexedDB) return Promise.reject(new Error("当前浏览器不支持 IndexedDB"));
+        appDataDbPromise = new Promise(function (resolve, reject) { let request; try { request = indexedDB.open(APP_DATA_DB_NAME, 1); } catch (error) { reject(error); return; } request.onupgradeneeded = function () { const db = request.result; if (!db.objectStoreNames.contains(APP_DATA_STORE)) db.createObjectStore(APP_DATA_STORE, { keyPath: "key" }); }; request.onsuccess = function () { resolve(request.result); }; request.onerror = function () { appDataDbPromise = null; reject(request.error || new Error("IndexedDB 打开失败")); }; request.onblocked = function () { appDataDbPromise = null; reject(new Error("IndexedDB 被其他页面占用")); }; }); return appDataDbPromise;
+      }
+      function appDataReadRaw(key) { return openAppDataDatabase().then(function (db) { return new Promise(function (resolve, reject) { const tx = db.transaction(APP_DATA_STORE, "readonly"); const request = tx.objectStore(APP_DATA_STORE).get(key); request.onsuccess = function () { resolve(request.result ? request.result.value : null); }; request.onerror = function () { reject(request.error); }; tx.onabort = function () { reject(tx.error || new Error("IndexedDB 读取事务被中止")); }; }); }); }
+      function appDataWriteRaw(entries) { return openAppDataDatabase().then(function (db) { return new Promise(function (resolve, reject) { const tx = db.transaction(APP_DATA_STORE, "readwrite"); const store = tx.objectStore(APP_DATA_STORE); entries.forEach(function (entry) { store.put({ key: entry.key, value: entry.value, updatedAt: Date.now() }); }); tx.oncomplete = function () { resolve(true); }; tx.onerror = function () { reject(tx.error || new Error("IndexedDB 写入失败")); }; tx.onabort = function () { reject(tx.error || new Error("IndexedDB 写入被中止，可能是存储空间不足")); }; }); }); }
+      function legacySnapshotForMigration() { return { settings: loadFromStorage(STORAGE_SETTINGS), messages: loadFromStorage(STORAGE_MESSAGES), groupMessages: loadFromStorage(STORAGE_GROUP_MESSAGES) }; }
+      async function loadAppDataAtStartup() {
+        const legacy = legacySnapshotForMigration();
+        try {
+          const saved = await Promise.all(APP_DATA_KEYS.map(appDataReadRaw)); appStorageBackend = "indexeddb";
+          if (saved[0] !== null && saved[0] !== undefined) { lastStorageError = null; return { settings: saved[0], messages: Array.isArray(saved[1]) ? saved[1] : [], groupMessages: Array.isArray(saved[2]) ? saved[2] : [], migrated: false }; }
+          if (legacy.settings !== null && legacy.settings !== undefined) {
+            const normalizedSettings = normalizeSettings(legacy.settings), normalizedMessages = normalizeMessages(legacy.messages || [], normalizedSettings.characters), normalizedGroups = normalizeGroupMessages(legacy.groupMessages || [], normalizedSettings.groups, normalizedSettings.characters);
+            await appDataWriteRaw([{ key: STORAGE_SETTINGS, value: normalizedSettings }, { key: STORAGE_MESSAGES, value: normalizedMessages }, { key: STORAGE_GROUP_MESSAGES, value: normalizedGroups }]);
+            const check = await Promise.all(APP_DATA_KEYS.map(appDataReadRaw)); if (!check[0] || check[0].activeCharacterId !== normalizedSettings.activeCharacterId) throw new Error("IndexedDB 迁移校验失败"); 
+            try { APP_DATA_KEYS.forEach(function (key) { window.localStorage.removeItem(key); }); } catch (error) { console.warn("旧存储副本清理失败（新数据已保存在IndexedDB）", error); }
+            appDataMigrationReport = "已将旧 localStorage 数据迁移到 IndexedDB（角色 " + normalizedSettings.characters.length + "，消息 " + normalizedMessages.length + "，群消息 " + normalizedGroups.length + "）。"; lastStorageError = null; console.info(appDataMigrationReport); return { settings: normalizedSettings, messages: normalizedMessages, groupMessages: normalizedGroups, migrated: true };
+          }
+          lastStorageError = null; return { settings: legacy.settings, messages: legacy.messages, groupMessages: legacy.groupMessages, migrated: false };
+        } catch (error) { appStorageBackend = "localstorage"; console.warn("IndexedDB 不可用，回退 localStorage", error); lastStorageError = null; return Object.assign({ migrated: false, fallback: true }, legacy); }
+      }
+      function persistAppData(key, value, label) {
+        if (appStorageBackend === "indexeddb") {
+          let snapshot; try { snapshot = JSON.parse(JSON.stringify(value)); } catch (error) { lastStorageError = error; showStorageWarning(); return false; }
+          lastStorageError = null; if (els && els.storageWarning) els.storageWarning.hidden = true;
+          appDataWriteChain = appDataWriteChain.catch(function () {}).then(function () { return appDataWriteRaw([{ key: key, value: snapshot }]); }).then(function () { appDataLastWriteError = null; lastStorageError = null; }).catch(function (error) { appDataLastWriteError = error; lastStorageError = error; console.warn("IndexedDB 保存失败：" + label, error); showStorageWarning(); }); return true;
+        }
+        try { window.localStorage.setItem(key, JSON.stringify(value)); lastStorageError = null; return true; } catch (error) { lastStorageError = error; console.warn("保存失败：" + label, error); showStorageWarning(); return false; }
+      }
+      window.__aiPhoneDataSnapshot = function () { return JSON.parse(JSON.stringify({ settings: state.settings, messages: state.messages, groupMessages: state.groupMessages, backend: appStorageBackend, pendingStorageError: appDataLastWriteError ? storageErrorDetail(appDataLastWriteError) : "", migrated: appDataMigrationReport })); };
+      window.__aiPhoneFlushStorage = function () { return appDataWriteChain.catch(function () {}).then(function () { return JSON.stringify({ ok: !appDataLastWriteError, backend: appStorageBackend, error: appDataLastWriteError ? storageErrorDetail(appDataLastWriteError) : "" }); }); };
+
       let lastStorageError = null;
 
       function storageErrorDetail(error) {
@@ -8331,12 +8372,12 @@
       function storageFailureHint(error) {
         const detail = storageErrorDetail(error || lastStorageError);
         return " 浏览器给出的原因：" + (detail || "未知")
-          + "。如果这个网页是在聊天软件或文件预览窗口里打开的，请关闭预览，用资源管理器双击 index.html，在 Edge 或 Chrome 里重新打开后再试；无痕模式或禁止网站数据也会这样。";
+          + "。常见原因：浏览器禁用了站点数据、无痕/预览窗口，或底层存储空间不足。请先导出备份，不要清除 Edge 站点数据；请使用 Edge/Chrome 正常窗口。";
       }
 
       function showStorageWarning() {
         if (!els.storageWarning) return;
-        els.storageWarning.textContent = "当前窗口不能把数据保存到本机，刷新或关闭后会丢失。" + storageFailureHint(lastStorageError);
+        els.storageWarning.textContent = "浏览器暂时没能把最新数据写入本机存储，刷新或关闭前请先导出备份。" + storageFailureHint(lastStorageError);
         els.storageWarning.hidden = false;
       }
 
@@ -8348,6 +8389,7 @@
           lastStorageError = null;
           return true;
         } catch (error) {
+          if (appStorageBackend === "indexeddb") { console.warn("localStorage 辅助缓存不可用；主数据仍在 IndexedDB", error); lastStorageError = null; return true; }
           lastStorageError = error;
           console.warn("本地存储不可用", error);
           showStorageWarning();
@@ -8356,49 +8398,15 @@
       }
 
       function saveSettings() {
-        try {
-          syncSharedMemoriesToPersonal();
-          syncLifeMemoriesToPersonal();
-          window.localStorage.setItem(STORAGE_SETTINGS, JSON.stringify(state.settings));
-          lastStorageError = null;
-          return true;
-        } catch (error) {
-          lastStorageError = error;
-          console.warn("保存设置失败", error);
-          showStorageWarning();
-          return false;
-        }
+        try { syncSharedMemoriesToPersonal(); syncLifeMemoriesToPersonal(); return persistAppData(STORAGE_SETTINGS, state.settings, "设置"); } catch (error) { lastStorageError = error; console.warn("保存设置失败", error); showStorageWarning(); return false; }
       }
-
-      function saveMessages() {
-        try {
-          window.localStorage.setItem(STORAGE_MESSAGES, JSON.stringify(state.messages));
-          lastStorageError = null;
-          return true;
-        } catch (error) {
-          lastStorageError = error;
-          console.warn("保存聊天记录失败", error);
-          showStorageWarning();
-          return false;
-        }
-      }
-
-      function saveGroupMessages() {
-        try {
-          window.localStorage.setItem(STORAGE_GROUP_MESSAGES, JSON.stringify(state.groupMessages));
-          lastStorageError = null;
-          return true;
-        } catch (error) {
-          lastStorageError = error;
-          console.warn("保存群聊记录失败", error);
-          showStorageWarning();
-          return false;
-        }
-      }
+      function saveMessages() { return persistAppData(STORAGE_MESSAGES, state.messages, "聊天记录"); }
+      function saveGroupMessages() { return persistAppData(STORAGE_GROUP_MESSAGES, state.groupMessages, "群聊记录"); }
 
       // ---------- 全局状态与模型解析 ----------
 
-      const initialSettings = normalizeSettings(loadFromStorage(STORAGE_SETTINGS));
+      const bootPersistedAppData = await loadAppDataAtStartup();
+      const initialSettings = normalizeSettings(bootPersistedAppData.settings);
       const state = {
         settings: initialSettings,
         aiCallLogs: [],
@@ -8406,8 +8414,8 @@
         modelCenterTab: "config",
         modelPromptCharacterId: "",
         debugSelectedCallId: "",
-        messages: normalizeMessages(loadFromStorage(STORAGE_MESSAGES), initialSettings.characters),
-        groupMessages: normalizeGroupMessages(loadFromStorage(STORAGE_GROUP_MESSAGES), initialSettings.groups, initialSettings.characters),
+        messages: normalizeMessages(bootPersistedAppData.messages || loadFromStorage(STORAGE_MESSAGES), initialSettings.characters),
+        groupMessages: normalizeGroupMessages(bootPersistedAppData.groupMessages || loadFromStorage(STORAGE_GROUP_MESSAGES), initialSettings.groups, initialSettings.characters),
         availableModels: [],
         busy: false,
         groupBusy: false,
@@ -10865,7 +10873,7 @@
 
       // ---------- 0.30 线下与五感场景 ----------
       function getSceneCharacter(){ let c=getCharacterById(sceneCharacterId); if(!c)c=getActiveCharacter()||state.settings.characters[0]; if(c){sceneCharacterId=c.id;c.scene=normalizeSceneState(c.scene);} return c||null; }
-      function saveSceneSettings(){ try { window.localStorage.setItem(STORAGE_SETTINGS, JSON.stringify(state.settings)); return true; } catch (e) { console.warn("保存场景失败", e); return false; } }
+      function saveSceneSettings(){ return saveSettings(); }
       function sceneElapsed(sa){return Math.max(0,Math.floor((Date.now()-sa.startedAt)/60000)+(Number(sa.offsetMinutes)||0));}
       function syncSceneFloating(){
         const box=document.getElementById("scene-floating-window"); if(!box)return; const c=state.settings.characters.find(function(x){ const st=normalizeSceneState(x.scene); return st.miniOpen&&st.active; }); if(!c){box.hidden=true;return;}
@@ -10969,7 +10977,7 @@
 
       // ================= 0.62 窥屏：User 不在场的角色群聊观察室 =================
       const PEEK_BATCH_MESSAGES = 8; const PEEK_MAX_ATTEMPTS = 12; const PEEK_CONTEXT_MESSAGES = 36;
-      let peekView = "library", peekChatId = "", peekBusy = false, peekStopRequested = false, peekLiveSpeaker = "", peekError = "", peekNotice = "";
+      let peekView = "library", peekChatId = "", peekBusy = false, peekStopRequested = false, peekLiveSpeaker = "", peekError = "", peekNotice = "", peekMemorySaving = false;
       const peekSelectedIds = new Set(); let peekDraftTitle = "", peekDraftPremise = "";
       function createDefaultPeek() { return { chats: [] }; }
       function normalizePeek(raw, characters) {
@@ -10977,7 +10985,7 @@
         (Array.isArray(raw.chats) ? raw.chats : []).slice(-80).forEach(x => {
           if (!x || typeof x !== "object") return; const castIds = (Array.isArray(x.castIds) ? x.castIds : []).filter((id, i, a) => valid.has(id) && a.indexOf(id) === i);
           if (castIds.length < 2) return; const msgs = (Array.isArray(x.messages) ? x.messages : []).slice(-500).map(m => ({ id: String(m.id || createId("peekmsg")).slice(0, 100), speakerId: String(m.speakerId || ""), speakerName: txt(m.speakerName, 60), text: txt(m.text, 1200), createdAt: Number(m.createdAt) || Date.now() })).filter(m => m.text && m.speakerName);
-          out.chats.push({ id: String(x.id || createId("peekchat")).slice(0, 100), title: txt(x.title, 80) || castIds.map(id => (characters.find(c => c.id === id) || {}).name || "").filter(Boolean).join("、") + "的窥屏局", castIds, premise: txt(x.premise, 1200), messages: msgs, nextHintId: castIds.includes(x.nextHintId) ? x.nextHintId : "", createdAt: Number(x.createdAt) || Date.now(), updatedAt: Number(x.updatedAt) || Date.now() });
+          out.chats.push({ id: String(x.id || createId("peekchat")).slice(0, 100), title: txt(x.title, 80) || castIds.map(id => (characters.find(c => c.id === id) || {}).name || "").filter(Boolean).join("、") + "的窥屏局", castIds, premise: txt(x.premise, 1200), messages: msgs, nextHintId: castIds.includes(x.nextHintId) ? x.nextHintId : "", sharedMemories: normalizeSharedMemories(x.sharedMemories), savedMessageCount: Math.min(msgs.length, Math.max(0, Math.round(Number(x.savedMessageCount) || 0))), memorySavedAt: Number(x.memorySavedAt) || 0, createdAt: Number(x.createdAt) || Date.now(), updatedAt: Number(x.updatedAt) || Date.now() });
         }); return out;
       }
       function peekGet() { if (!state.settings.peek || typeof state.settings.peek !== "object") state.settings.peek = createDefaultPeek(); if (!Array.isArray(state.settings.peek.chats)) state.settings.peek.chats = []; return state.settings.peek; }
@@ -11014,7 +11022,7 @@
         if (pass || !text) return { pass: true, nextName: nextName, parts: [] }; return { pass: false, nextName: nextName, parts: splitAssistantReplyIntoMessages(text).slice(0, 3) };
       }
       async function peekGenerateBatch() {
-        if (peekBusy) return; const chat = peekCurrent(); if (!chat) return; const cast = peekCast(chat); if (cast.length < 2) { peekError = "这局至少需要两位仍存在的角色。"; renderPeekScreen(); return; }
+        if (peekBusy || peekMemorySaving) return; const chat = peekCurrent(); if (!chat) return; const cast = peekCast(chat); if (cast.length < 2) { peekError = "这局至少需要两位仍存在的角色。"; renderPeekScreen(); return; }
         if (state.busy || state.groupBusy || state.lifeBusy || state.momentBusy || state.roleAppsBusy || state.plazaBusy || studioBusy) { peekError = "现在有别的模型请求正在进行，等它结束后再窥屏。"; renderPeekScreen(); return; }
         peekBusy = true; peekStopRequested = false; peekError = ""; peekNotice = ""; peekView = "play"; renderPeekScreen();
         const startCount = chat.messages.length; let added = 0, attempts = 0; const errors = []; let hintId = chat.nextHintId || "";
@@ -11033,24 +11041,46 @@
           if (wasStopped) peekNotice = "已停下，本轮新增 " + added + " 句话。"; else if (added === 0 && !errors.length) peekNotice = "他们这轮没接话。可以再点一次继续，或者新开一局换个组合。"; else peekNotice = "本轮新增 " + added + " 句话" + (errors.length ? "；其余角色未继续尝试。" : "。") + (castLeft < 2 ? " 目前可发言角色不足两位，请新建窥屏局。" : ""); renderPeekScreen();
         }
       }
-      function peekStop() { if (!peekBusy) return; peekStopRequested = true; peekNotice = "正在停在这一句之后，等角色说完当前的话…"; renderPeekScreen(); }
+      function peekStop() { if (!peekBusy || peekMemorySaving) return; peekStopRequested = true; peekNotice = "正在停在这一句之后，等角色说完当前的话…"; renderPeekScreen(); }
       function peekStart() {
-        if (peekBusy) return; const titleEl = document.getElementById("peek-title-input"), premiseEl = document.getElementById("peek-premise-input"); const ids = Array.from(peekSelectedIds).filter(id => getCharacterById(id)); const cast = ids.map(getCharacterById);
+        if (peekBusy || peekMemorySaving) return; const titleEl = document.getElementById("peek-title-input"), premiseEl = document.getElementById("peek-premise-input"); const ids = Array.from(peekSelectedIds).filter(id => getCharacterById(id)); const cast = ids.map(getCharacterById);
         if (cast.length < 2) { peekError = "至少选择两位角色，才能拉一个他们自己的窥屏群。"; renderPeekScreen(); return; } if (state.busy || state.groupBusy || state.lifeBusy || state.momentBusy || state.roleAppsBusy || state.plazaBusy || studioBusy) { peekError = "现在有别的模型请求正在进行，等它结束后再开新局。"; renderPeekScreen(); return; }
         const missing = cast.filter(c => !resolveCharacterSelection(c)); if (missing.length) { peekError = "请先在角色卡里配置模型：" + missing.map(c => c.name).join("、") + "。"; renderPeekScreen(); return; }
-        const cleanTitle = cleanText(String(titleEl && titleEl.value || ""), 80).trim(); const premise = cleanText(String(premiseEl && premiseEl.value || ""), 1200).trim(); const now = Date.now(); const chat = { id: createId("peekchat"), title: cleanTitle || cast.map(c => c.name).join("、") + "的窥屏局", castIds: ids, premise: premise, messages: [], nextHintId: "", createdAt: now, updatedAt: now }; peekGet().chats.unshift(chat); peekSave(); peekDraftTitle = ""; peekDraftPremise = ""; peekView = "play"; peekChatId = chat.id; peekNotice = ""; peekError = "";
+        const cleanTitle = cleanText(String(titleEl && titleEl.value || ""), 80).trim(); const premise = cleanText(String(premiseEl && premiseEl.value || ""), 1200).trim(); const now = Date.now(); const chat = { id: createId("peekchat"), title: cleanTitle || cast.map(c => c.name).join("、") + "的窥屏局", castIds: ids, premise: premise, messages: [], nextHintId: "", sharedMemories: [], savedMessageCount: 0, memorySavedAt: 0, createdAt: now, updatedAt: now }; peekGet().chats.unshift(chat); peekSave(); peekDraftTitle = ""; peekDraftPremise = ""; peekView = "play"; peekChatId = chat.id; peekNotice = ""; peekError = "";
         return peekGenerateBatch();
       }
-      function peekDelete(id) { if (peekBusy) { peekError = "正在生成时不能删除，先点停下。"; renderPeekScreen(); return; } const chat = peekGet().chats.find(c => c.id === id); if (!chat || !window.confirm("删除窥屏局「" + chat.title + "」和它的旁观记录？角色卡与普通聊天不会被删除。")) return; peekGet().chats = peekGet().chats.filter(c => c.id !== id); if (peekChatId === id) { peekChatId = ""; peekView = "library"; } peekNotice = "已删除这局窥屏记录。"; peekError = ""; peekSave(); renderPeekScreen(); }
+      function peekDelete(id) { if (peekBusy || peekMemorySaving) { peekError = "正在生成或整理共同记忆时不能删除，请稍等。"; renderPeekScreen(); return; } const chat = peekGet().chats.find(c => c.id === id); if (!chat || !window.confirm("删除窥屏局「" + chat.title + "」和它的旁观记录？角色卡与普通聊天不会被删除。")) return; peekGet().chats = peekGet().chats.filter(c => c.id !== id); if (peekChatId === id) { peekChatId = ""; peekView = "library"; } peekNotice = "已删除这局窥屏记录。"; peekError = ""; peekSave(); renderPeekScreen(); }
       function peekFeedback(content) { if (peekNotice) content.appendChild(peekEl("p", "peek-notice", peekNotice)); if (peekError) { const e = peekEl("p", "peek-error", peekError); e.setAttribute("role", "alert"); content.appendChild(e); } }
+      function peekUnsavedMessages(chat) { return chat.messages.slice(Math.min(chat.messages.length, Math.max(0, Number(chat.savedMessageCount) || 0))); }
+      function peekSharedMemoryTarget(chat) { const names = peekCast(chat).map(c => c.name); return (chat.castIds.length === 2 ? "两人" : "这 " + chat.castIds.length + " 人的群") + "共同记忆"; }
+      async function peekSaveSharedMemories() {
+        if (peekBusy || peekMemorySaving) return; const chat = peekCurrent(); if (!chat) return; const fresh = peekUnsavedMessages(chat); if (!fresh.length) { peekNotice = "这一段已经保存过共同记忆了。继续聊出新的内容后，可以再保存新增部分。"; renderPeekScreen(); return; }
+        const cast = peekCast(chat), rank = new Map(chat.castIds.map((id, i) => [id, i])); cast.sort((a, b) => (rank.get(a.id) || 0) - (rank.get(b.id) || 0)); const owner = cast.find(c => resolveCharacterSelection(c)); const config = owner ? ({ protocol: resolveCharacterSelection(owner).provider.protocol, baseUrl: resolveCharacterSelection(owner).provider.baseUrl, apiKey: resolveCharacterSelection(owner).provider.apiKey, model: resolveCharacterSelection(owner).model }) : null;
+        if (!config || cast.length < 2) { peekError = "至少要有两位仍存在且有模型的在场角色，才能保存成共同记忆。"; renderPeekScreen(); return; }
+        peekMemorySaving = true; peekError = ""; peekNotice = ""; renderPeekScreen();
+        try {
+          const names = cast.map(c => c.name); const transcript = fresh.map(m => m.speakerName + "：" + m.text).join("\n");
+          const systemPrompt = ["你是“AI 小手机”的窥屏共同记忆整理助手。请从下面的窥屏新发言中提炼最多 3 条在场角色以后可以共同记得的重点。", "【身份规则】User 只是旁观者，从未参加这些对话；绝不能把用户写成参与者或把用户的行为/关系写进来。只能记录在场角色「" + names.join("、") + "」在原文中实际说出或明确发生的共同经历、约定、发现、关系变化。每条使用中文第三人称并明确写出角色姓名，禁止用我、你、TA、他、她。", "不得编造原文没有的事实，不得写只有某一位角色知道的心理活动；这是所有在场角色都能知道的群共同记忆。每条给 evidence：从上面对话中某一条角色发言正文逐字复制的一段连续原文，不改写、不拼接、不概括。只输出合法JSON数组：[{\"text\":\"明确写角色名的共同记忆\",\"evidence\":\"逐字原文片段\"}]。没有值得记的就输出 []。"].join("\n");
+          const raw = await callModel(config, { purpose: "窥屏共同记忆 · " + chat.title, systemPrompt: systemPrompt, turns: [{ role: "user", text: "窥屏群：" + chat.title + "\n在场角色：" + names.join("、") + "（User不在场，不是参与者）\n\n新发言原文（按时间顺序，冒号前是唯一说话者）：\n" + transcript + "\n\n请只输出有原文证据的JSON数组。" }], maxTokens: 900 });
+          let text = String(raw || "").trim().replace(/^```(?:json)?\s*/i, "").replace(/\s*```$/, ""); let data; try { data = JSON.parse(text); } catch (e) { const a = text.indexOf("["), b = text.lastIndexOf("]"); if (a >= 0 && b > a) try { data = JSON.parse(text.slice(a, b + 1)); } catch (_) {} } if (data && !Array.isArray(data) && Array.isArray(data.memories)) data = data.memories; if (!Array.isArray(data)) data = [];
+          const norm = v => cleanText(String(v || ""), 1000).replace(/\s+/g, " ").trim(); const existing = new Set((chat.sharedMemories || []).map(m => sharedMemoryFingerprint(m.text))); const accepted = [];
+          data.slice(0, 8).forEach(item => { if (!item || typeof item !== "object") return; const memoryText = norm(item.text), evidence = norm(item.evidence); if (!memoryText || !evidence) return; if (/用户|user/i.test(memoryText) || !cast.some(c => memoryText.includes(c.name))) return; if (state.settings.characters.some(c => !chat.castIds.includes(c.id) && c.name && memoryText.includes(c.name))) return; if (/我|你|ta|她|他/i.test(memoryText.replace(/其他|吉他|他人/g, ""))) return; if (!fresh.some(m => norm(m.text).includes(evidence))) return; const fp = sharedMemoryFingerprint(memoryText); if (!fp || existing.has(fp)) return; existing.add(fp); accepted.push({ id: createId("sharedmem"), text: memoryText, source: "manual", verified: true, verifiedAt: Date.now(), evidence: evidence, createdAt: Date.now() }); });
+          if (!accepted.length) throw new FriendlyError("模型这轮没有返回带原文证据、且明确写在场角色姓名的有效共同记忆，本次没有写入。可以再点一次重试。");
+          chat.sharedMemories = (chat.sharedMemories || []).concat(accepted); chat.savedMessageCount = chat.messages.length; chat.memorySavedAt = Date.now(); chat.updatedAt = Date.now(); if (!peekSave()) throw new FriendlyError("浏览器没有成功保存共同记忆。");
+          peekNotice = "已将本段新增的 " + accepted.length + " 条重点保存为" + peekSharedMemoryTarget(chat) + "，并同步给" + names.join("、") + "。以后他们在普通聊天里会把这当作共同记得的事。";
+        } catch (error) { peekError = "保存共同记忆失败：" + formatError(error); } finally { peekMemorySaving = false; renderPeekScreen(); }
+      }
+
       function renderPeekScreen() {
         const body = document.getElementById("peek-content"); if (!body) return; body.replaceChildren(); const chars = state.settings.characters || []; const castIds = new Set(peekSelectedIds); Array.from(castIds).forEach(id => { if (!getCharacterById(id)) peekSelectedIds.delete(id); });
         if (peekView === "play") { const chat = peekCurrent(); if (!chat) { peekView = "library"; } else {
-          const cast = peekCast(chat); const head = peekEl("div", "peek-room-head"); const back = peekBtn("← 窥屏大厅", "mini-button", function () { peekView = "library"; peekError = ""; peekNotice = ""; renderPeekScreen(); }, "peek-back-library-btn"); back.disabled = peekBusy; head.append(back, peekEl("h2", "peek-room-title", chat.title)); head.appendChild(peekEl("p", "peek-room-cast", "在场：" + cast.map(c => c.name).join("、") + "　｜　User 不在场")); if (chat.premise) head.appendChild(peekEl("p", "peek-room-premise", "开场由头：" + chat.premise)); body.appendChild(head);
+          const cast = peekCast(chat); const head = peekEl("div", "peek-room-head"); const back = peekBtn("← 窥屏大厅", "mini-button", function () { peekView = "library"; peekError = ""; peekNotice = ""; renderPeekScreen(); }, "peek-back-library-btn"); back.disabled = peekBusy || peekMemorySaving; head.append(back, peekEl("h2", "peek-room-title", chat.title)); head.appendChild(peekEl("p", "peek-room-cast", "在场：" + cast.map(c => c.name).join("、") + "　｜　User 不在场")); if (chat.premise) head.appendChild(peekEl("p", "peek-room-premise", "开场由头：" + chat.premise)); body.appendChild(head);
           const log = peekEl("div", "peek-chat-log"); log.id = "peek-chat-log"; if (!chat.messages.length) log.appendChild(peekEl("p", "peek-empty", peekBusy ? "正在等第一句话……" : "还没有发言。")); chat.messages.forEach(m => { const row = peekEl("article", "peek-msg peek-tone-" + Math.max(0, chat.castIds.indexOf(m.speakerId)) % 6); row.dataset.peekMessageId = m.id; const meta = peekEl("div", "peek-msg-head"); meta.append(peekEl("span", "peek-avatar", m.speakerName.slice(0, 1)), peekEl("strong", "", m.speakerName), peekEl("time", "", formatMomentTime(m.createdAt))); const bubble = peekEl("p", "peek-bubble", m.text); row.append(meta, bubble); log.appendChild(row); }); body.appendChild(log);
           if (peekBusy) { const ind = peekEl("div", "peek-busy"); ind.id = "peek-busy-indicator"; ind.append(peekEl("span", "peek-dots", "● ● ●"), peekEl("span", "", peekStopRequested ? "正在停在当前这句之后…" : (peekLiveSpeaker ? peekLiveSpeaker + " 正在说话…" : "他们正在想下一句…"))); body.appendChild(ind); const stop = peekBtn(peekStopRequested ? "正在停下…" : "停下，就聊到这里", "button button--secondary", peekStop, "peek-stop-btn"); stop.disabled = peekStopRequested; body.appendChild(stop); }
-          else { const row = peekEl("div", "peek-controls"); row.append(peekBtn("继续聊几句（再生成最多 " + PEEK_BATCH_MESSAGES + " 句）", "button button--primary", function () { peekNotice = ""; peekError = ""; peekGenerateBatch(); }, "peek-continue-btn"), peekBtn("删除这局记录", "button button--danger", function () { peekDelete(chat.id); }, "peek-delete-chat-btn")); body.appendChild(row); body.appendChild(peekEl("p", "peek-tip", "旁观模式：你不能插话，角色只看见彼此的消息。点一次继续，会由角色的模型轮流生成最多 " + PEEK_BATCH_MESSAGES + " 句；可以中途停下。")); }
-          peekFeedback(body); return;
+          else { const pendingCount = peekUnsavedMessages(chat).length; if (peekMemorySaving) { const ind2 = peekEl("div", "peek-busy"); ind2.id = "peek-memory-saving"; ind2.textContent = "正在把这段对话提炼成共同记忆…"; body.appendChild(ind2); } const row = peekEl("div", "peek-controls"); const go = peekBtn("继续聊几句（再生成最多 " + PEEK_BATCH_MESSAGES + " 句）", "button button--primary", function () { peekNotice = ""; peekError = ""; peekGenerateBatch(); }, "peek-continue-btn"); go.disabled = peekMemorySaving; const saveBtn = peekBtn(peekMemorySaving ? "正在整理共同记忆…" : (pendingCount > 0 ? "保存本段为" + peekSharedMemoryTarget(chat) : "本段已保存为共同记忆"), pendingCount > 0 ? "button button--secondary" : "button button--secondary", peekSaveSharedMemories, "peek-save-memory-btn"); saveBtn.disabled = peekMemorySaving || pendingCount === 0; const delBtn = peekBtn("删除这局记录", "button button--danger", function () { peekDelete(chat.id); }, "peek-delete-chat-btn"); delBtn.disabled = peekMemorySaving; row.append(go, saveBtn, delBtn); body.appendChild(row); if (chat.sharedMemories && chat.sharedMemories.length) body.appendChild(peekEl("p", "peek-memory-count", "已保存 " + chat.sharedMemories.length + " 条窥屏共同记忆 · 已同步给 " + cast.map(c => c.name).join("、"))); body.appendChild(peekEl("p", "peek-tip", "旁观模式：你不能插话，角色只看见彼此的消息。点一次继续，会由角色的模型轮流生成最多 " + PEEK_BATCH_MESSAGES + " 句；可以中途停下。每段聊完可点保存共同记忆：只提炼上次保存后的新发言，失败不会写入，避免重复。保存时会额外调用一次整理模型。")); }
+          peekFeedback(body);
+          requestAnimationFrame(function () { const box = document.getElementById("peek-content"); if (box && peekView === "play" && peekChatId === chat.id) box.scrollTop = box.scrollHeight; });
+          return;
         } }
         const hero = peekEl("section", "peek-hero"); hero.append(peekEl("p", "peek-eyebrow", "只观察，不参与"), peekEl("h2", "", "窥屏"), peekEl("p", "", "把几位角色拉进一个只属于他们的群。你坐在玻璃外面看他们聊天，不能插话、不会出现在对话里；每点一次继续，他们才多聊几句。")); body.appendChild(hero);
         const builder = peekEl("section", "peek-builder"); builder.appendChild(peekEl("h3", "", "新建一局 · 选择在场角色")); builder.appendChild(peekEl("p", "peek-tip", "至少选两位。每位角色用自己的模型、自己的角色卡，以及当前的自己的生活来开启和接续话题。"));
@@ -12343,6 +12373,8 @@ const plazaFeedbackEl = document.getElementById("plaza-feedback"); if (plazaFeed
 
       // ================= 0.66 更新日志：独立信息页 =================
       const APP_CHANGELOG = [
+        {"version": "0.68", "title": "存储升级到 IndexedDB，告别 5 MB 上限", "summary": "设置、私聊和群聊不再主要挤在约 5 MB 的 localStorage，而是保存到容量更大的 IndexedDB。旧数据首次启动自动无损迁移，之后更新网页不需要重新迁移或导入备份。", "highlights": ["设置、私聊、群聊迁到 IndexedDB；旧 localStorage 数据自动写入并校验后才清理旧副本", "同一网址更新新版仍沿用 IndexedDB 数据，不需要重新导入备份或重填模型 API Key", "保存按顺序写入，最新快照不会因异步覆盖成旧数据", "IndexedDB 不可用时保留旧 localStorage 回退并显示真实错误，仍建议先导出备份", "清空全部数据会同时重置 IndexedDB；旧备份仍可恢复。备份仍不含 API Key"]},
+        {"version": "0.67", "title": "窥屏可滚动、聊天记录可回看，并保存成共同记忆", "summary": "修复窥屏页面拖不动的问题，改成更接近微信的群聊阅读布局；记录持久保存后可重新打开、继续生成。每次一段聊完，可以把新增对话保存成在场角色共同记得的事。", "highlights": ["窥屏页面可纵向滚动并自动跟随最新消息，旧消息和控制按钮都能滑到", "聊天气泡改为微信式灰底、头像、昵称、时间与白色气泡；历史记录列表保留可重新打开继续看", "每轮生成结束后出现“保存本段为共同记忆”按钮，不自动写入，由你点击决定", "两人聊天保存为两人的窥屏共同记忆；三人及以上同步给这组所有在场角色", "AI 只提炼上次保存之后的新发言，必须写在场角色姓名并提供逐字原文证据；失败/无证据不写入", "保存的共同记忆会同步到参与者个人记忆，并在他们之后的普通聊天中作为共同背景生效"]},
  {
   "title": "新增更新日志信息页",
   "summary": "设置页原本挤在底部的大段版本文字被移入独立“更新日志”页面。现在可以像信息界面一样浏览每个版本，并搜索功能或版本号。",
@@ -13958,6 +13990,7 @@ const plazaFeedbackEl = document.getElementById("plaza-feedback"); if (plazaFeed
             return "· " + memory.text;
           }).join("\n"));
         });
+        ((state.settings.peek && state.settings.peek.chats) || []).forEach(function (chat) { if (!Array.isArray(chat.sharedMemories) || !chat.sharedMemories.length || !(chat.castIds || []).includes(character.id)) return; blocks.push("【窥屏共同 · 「" + chat.title + "」】\n" + chat.sharedMemories.filter(function (m) { return m.quarantined !== true; }).slice(-MAX_INJECTED_SHARED_MEMORIES).map(function (memory) { return "· " + memory.text; }).join("\n")); });
         if (blocks.length === 0) return "";
         return "【你在群聊里的共同记忆】\n以下是你所在的群聊里公开说过、所有群成员都共同记得的事。它们是你已经知道的共同背景，不是私聊秘密，也不是需要每次复述的台词；只在相关时自然使用，也不要把它说成只属于你一个人的秘密：\n" + blocks.join("\n");
       }
@@ -17692,7 +17725,7 @@ const plazaFeedbackEl = document.getElementById("plaza-feedback"); if (plazaFeed
 
       function isSharedMirrorMemory(memory) {
         return Boolean(memory && typeof memory === "object"
-          && (memory.sharedScope === "group" || memory.sharedScope === "relationship")
+          && (memory.sharedScope === "group" || memory.sharedScope === "relationship" || memory.sharedScope === "peek")
           && typeof memory.sharedScopeId === "string" && memory.sharedScopeId
           && typeof memory.sharedMemoryId === "string" && memory.sharedMemoryId);
       }
@@ -17723,7 +17756,7 @@ const plazaFeedbackEl = document.getElementById("plaza-feedback"); if (plazaFeed
       }
 
       function sharedMirrorId(scope, memoryId) {
-        return (scope === "group" ? "gshare-" : "rshare-") + memoryId.slice(0, 70);
+        return (scope === "group" ? "gshare-" : (scope === "peek" ? "pshare-" : "rshare-")) + memoryId.slice(0, 70);
       }
 
       function findSharedMemorySource(memory) {
@@ -17733,6 +17766,7 @@ const plazaFeedbackEl = document.getElementById("plaza-feedback"); if (plazaFeed
           const item = group && group.sharedMemories.find(function (entry) { return entry.id === memory.sharedMemoryId; });
           return group && item ? { type: "group", entity: group, item: item, label: "群聊共同 · " + group.name } : null;
         }
+        if (memory.sharedScope === "peek") { const chat = (state.settings.peek && state.settings.peek.chats || []).find(function (entry) { return entry.id === memory.sharedScopeId; }); const item = chat && (chat.sharedMemories || []).find(function (entry) { return entry.id === memory.sharedMemoryId; }); return chat && item ? { type: "peek", entity: chat, item: item, label: "窥屏共同 · " + chat.title } : null; }
         const relationship = state.settings.relationships.find(function (entry) { return entry.id === memory.sharedScopeId; });
         const item = relationship && relationship.sharedMemories.find(function (entry) { return entry.id === memory.sharedMemoryId; });
         if (!relationship || !item) return null;
@@ -17745,6 +17779,7 @@ const plazaFeedbackEl = document.getElementById("plaza-feedback"); if (plazaFeed
           const group = getGroupById(memory.sharedScopeId);
           return group ? "群聊共同 · " + group.name : "群聊共同记忆（已移除）";
         }
+        if (memory.sharedScope === "peek") { const chat = (state.settings.peek && state.settings.peek.chats || []).find(function (entry) { return entry.id === memory.sharedScopeId; }); return chat ? "窥屏共同 · " + chat.title : "窥屏共同记忆（已移除）"; }
         const relationship = state.settings.relationships.find(function (entry) { return entry.id === memory.sharedScopeId; });
         if (!relationship) return "关系共同记忆（已移除）";
         const otherId = relationship.aId === character.id ? relationship.bId : relationship.aId;
@@ -17802,6 +17837,7 @@ const plazaFeedbackEl = document.getElementById("plaza-feedback"); if (plazaFeed
             (group.sharedMemories || []).forEach(function (memory) { addDesired(characterId, "group", group.id, memory); });
           });
         });
+        ((state.settings.peek && state.settings.peek.chats) || []).forEach(function (chat) { (chat.castIds || []).forEach(function (characterId) { (chat.sharedMemories || []).forEach(function (memory) { if (memory.quarantined !== true) addDesired(characterId, "peek", chat.id, memory); }); }); });
         let changed = false;
         state.settings.characters.forEach(function (character) {
           const current = Array.isArray(character.longMemories) ? character.longMemories : [];
@@ -20986,7 +21022,8 @@ const plazaFeedbackEl = document.getElementById("plaza-feedback"); if (plazaFeed
         } catch (error) {
           console.warn("清空本机存储失败", error);
         }
-
+        // IndexedDB 后端也立即写入刚重置的默认状态（异步队列按顺序覆盖旧内容）。
+        saveSettings(); saveMessages(); saveGroupMessages();
         state.aiCallLogs = []; state.aiUsageTotals = { calls: 0, failed: 0, inputTokens: 0, outputTokens: 0, estimatedCalls: 0, cost: 0 }; state.aiLastCallMeta = null; appearanceDraft = null; state.modelCenterTab = "config"; state.modelPromptCharacterId = "";
         clearModelDiscovery();
         els.manualModelInput.value = "";
@@ -21557,6 +21594,7 @@ const plazaFeedbackEl = document.getElementById("plaza-feedback"); if (plazaFeed
         renderMessages();
         renderGroupChat();
       });
+      const primaryStorageNote = document.getElementById("primary-storage-note"); if (primaryStorageNote) primaryStorageNote.textContent = appStorageBackend === "indexeddb" ? "主存储：IndexedDB（已启用）" + (appDataMigrationReport ? " · " + appDataMigrationReport : " · 设置、私聊与群聊保存在容量更大的浏览器数据库里") : "主存储：localStorage（IndexedDB 不可用，已回退）· 请及时导出备份";
     })();
 
   </script>
